@@ -1,0 +1,56 @@
+print('Bem vindo à Hogwarts! Responda-me estás perguntas para que eu escolha sua casa')
+print('')
+Question1 = int(input('Q1) Quando eu morrer, quero que as pessoas se lembrem de mim como: \n1) O Bom \n2) O Grande \n3) O Sábio \n4) O Ousado  Respondame:'))
+print('')
+Question2 = int(input('Q2) Você gosta do Amanhecer ou do Anoitecer? \n1) Amanhecer \n2) Anoitecer Respondame:'))
+print('')
+Question3 = int(input('Q3) Qual tipo de instrumento mais agrada ao seu ouvido? \n1) O violino \n2) O trompete \n3) O piano \n4) O tambor Respondame:'))
+G = 0
+C = 0
+S = 0
+L = 0
+
+
+if Question1 == 4:
+  G += 4
+elif Question1 == 3:
+  C += 4
+elif Question1 == 2:
+  S += 4
+elif Question1 == 1:
+  L += 4
+else:
+  print('Entrada inválida') 
+  print('')
+  Question1 = int(input(' Responda Novamente: Q1) Quando eu morrer, quero que as pessoas se lembrem de mim como: \n1) O Bom \n2) O Grande \n3) O Sábio \n4) O Ousado  Respondame:'))
+
+if Question3 == 4:
+  G += 4
+elif Question3 == 3:
+  C += 4
+elif Question3 == 2:
+  S += 4
+elif Question3 == 1:
+  L += 4
+else:
+  print('Entrada inválida') 
+  Question3 = int(input('Responda Novamente: Q3) Qual tipo de instrumento mais agrada ao seu ouvido? \n1) O violino \n2) O trompete \n3) O piano \n4) O tambor Respondame:'))
+
+if Question2 == 1:
+  G += 4
+  L += 4
+elif Question2 == 2:
+  C += 4
+  S += 4
+else:
+  print('Entrada inválida') 
+  Question2 = int(input('Responda Novamente: Q2) Você gosta do Amanhecer ou do Anoitecer? \n1) Amanhecer \n2) Anoitecer Respondame:'))
+
+if G > C and G > S and G > L:
+    print('Você vai para 🦁 Grifinória')
+elif C > G and C > S and C > L:
+    print('Você vai para 🦅 Corvinal')
+elif L > G and L > S and L > C:
+    print('Você vai para 🦡 Lufa-Lufa')
+elif S > G and S > L and S > C:
+    print('Você vai para 🐍 Sonserina')
